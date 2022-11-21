@@ -1,0 +1,4 @@
+## Information
+### We, at Calm Games and Infrared Productions, believe in security, and it is one of our top priorities with this project. We want to provide users with the safest experience possible while making the platform enjoyable. We DO NOT collect any data except what is provided, and even that data is NOT shared with 3RD party entities. We collect it for verification purposes. We will make it VERY CLEAR if your information is being shared. We also will not be collecting data for the algorithm. You must provide the information to see curated content for you. This is to better improve security by collecting minimal data.
+## NSFW Content Warning
+### NSFW Content, to upload or watch it, you must verify you are above the age of 18. This will be done through 3RD party services. We cannot control what they do with this data. Read their terms and privacy policy.
